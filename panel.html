@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Panel de Control</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="panel-body">
+
+  <header class="panel-header">
+    <div>
+      <h1>Panel de Control</h1>
+      <p>Administra los textos, imagen y WhatsApp de la página.</p>
+    </div>
+
+    <div class="panel-actions">
+      <a href="index.html" target="_blank" class="btn-secondary">Ver página</a>
+      <button id="btnSalir" class="btn-danger">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="panel-container">
+
+    <form id="panelForm" class="panel-form">
+
+      <section class="panel-section">
+        <h2>Datos generales</h2>
+
+        <label>Nombre / Logo</label>
+        <input type="text" id="logoTextoInput" />
+
+        <label>Número de WhatsApp</label>
+        <input type="text" id="whatsappInput" placeholder="56912345678" />
+
+        <small>
+          Escribe el número sin +, sin espacios y sin guiones. Ejemplo: 56912345678
+        </small>
+      </section>
+
+      <section class="panel-section">
+        <h2>Portada principal</h2>
+
+        <label>Título principal</label>
+        <input type="text" id="tituloPrincipalInput" />
+
+        <label>Subtítulo principal</label>
+        <textarea id="subtituloPrincipalInput"></textarea>
+
+        <label>Imagen principal URL</label>
+        <input type="text" id="imagenHeroInput" />
+
+        <small>
+          Puedes pegar una URL de imagen. Ejemplo: imagen de aire acondicionado.
+        </small>
+
+        <label>Texto botón WhatsApp portada</label>
+        <input type="text" id="textoBotonHeroInput" />
+      </section>
+
+      <section class="panel-section">
+        <h2>Servicios</h2>
+
+        <label>Título sección servicios</label>
+        <input type="text" id="tituloServiciosInput" />
+
+        <div class="grid-panel">
+          <div>
+            <h3>Servicio 1</h3>
+            <label>Título</label>
+            <input type="text" id="servicio1TituloInput" />
+
+            <label>Texto</label>
+            <textarea id="servicio1TextoInput"></textarea>
+          </div>
+
+          <div>
+            <h3>Servicio 2</h3>
+            <label>Título</label>
+            <input type="text" id="servicio2TituloInput" />
+
+            <label>Texto</label>
+            <textarea id="servicio2TextoInput"></textarea>
+          </div>
+
+          <div>
+            <h3>Servicio 3</h3>
+            <label>Título</label>
+            <input type="text" id="servicio3TituloInput" />
+
+            <label>Texto</label>
+            <textarea id="servicio3TextoInput"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-section">
+        <h2>Nosotros</h2>
+
+        <label>Título Nosotros</label>
+        <input type="text" id="tituloNosotrosInput" />
+
+        <label>Texto Nosotros</label>
+        <textarea id="textoNosotrosInput"></textarea>
+      </section>
+
+      <section class="panel-section">
+        <h2>Contacto</h2>
+
+        <label>Título Contacto</label>
+        <input type="text" id="tituloContactoInput" />
+
+        <label>Texto Contacto</label>
+        <textarea id="textoContactoInput"></textarea>
+
+        <label>Texto botón WhatsApp contacto</label>
+        <input type="text" id="textoBotonContactoInput" />
+      </section>
+
+      <section class="panel-section">
+        <h2>Footer</h2>
+
+        <label>Texto inferior</label>
+        <input type="text" id="footerTextoInput" />
+      </section>
+
+      <div class="panel-buttons">
+        <button type="submit" class="btn-save">Guardar cambios</button>
+        <button type="button" id="btnReset" class="btn-reset">Restaurar original</button>
+      </div>
+
+      <p id="mensajePanel" class="mensaje-ok"></p>
+
+    </form>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

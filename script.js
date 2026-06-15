@@ -1,0 +1,1 @@
+console.log("Página de Aires Acondicionados cargada correctamente");
